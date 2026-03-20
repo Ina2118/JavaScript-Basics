@@ -21,8 +21,15 @@ It includes tasks on topics such as:
    ```bash
    cd <exercise-folder>
    
-5.▶️ Run the JavaScript file using Node.js:
-   node <file-name.js>
-   Example:
-    cd Conditional\ constructions
-    node task.js
+5. ▶️ Run the JavaScript file using Node.js:
+
+   - 💻 Run the file:  
+     ```bash
+     node <file-name.js>
+     ```
+
+   - 📂 Example:  
+     ```bash
+     cd Conditional\ constructions
+     node task.js
+     ```
